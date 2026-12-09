@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VetLink Prototype</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="grow"><b class="brand">🐾 VetLink</b><small data-t="sub"></small></div>
+    <button class="back lang" id="lang" aria-label="Language" title="Bahasa / Language"></button>
+    <button class="btn" id="consultBtn" aria-expanded="false" aria-controls="side">💬 <span data-t="consult"></span><span class="badge" id="online"></span></button>
+  </header>
+  <div class="chips" id="fcat" role="group" aria-label="Category filter"></div>
+  <div class="chips" id="fsp" role="group" aria-label="Pet filter"></div>
+
+  <div class="stage">
+    <div id="map">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <rect x="62" y="62" width="30" height="20" rx="3" fill="var(--park)"/>
+        <rect x="3" y="64" width="16" height="12" rx="3" fill="var(--park)"/>
+        <path d="M0 88 C25 80 45 98 70 90 S100 86 100 92 L100 100 L0 100Z" fill="var(--water)"/>
+        <path class="r" style="stroke-width:12" d="M0 30H100M0 54H100M26 0V100M64 0V100"/>
+        <path class="r" style="stroke-width:5" d="M0 74L100 66M45 0V100M0 14H100"/>
+      </svg>
+      <span class="count" id="count" hidden></span>
+      <i class="you" title="You are here"></i>
+      <div id="sheet" role="dialog" aria-label="Place details"></div>
+    </div>
+
+    <aside id="side" aria-label="Consultation">
+      <div class="shead">
+        <button class="back" id="sback" hidden aria-label="Back to vets">←</button>
+        <h2 id="stitle">Consult a vet</h2>
+        <span class="tag ok" id="sver" hidden data-t="ver"></span>
+        <button class="back" id="sfull" aria-label="Fullscreen">⤢</button>
+        <button class="back" id="sclose" aria-label="Close consultation">×</button>
+      </div>
+      <p class="note" id="lnote" data-t="lnote"></p>
+      <div class="list" id="vlist"></div>
+      <div class="pay" id="pay"></div>
+      <div class="chat">
+        <button class="where" id="cwhere"></button>
+        <p class="note" id="cnote"></p>
+        <div class="msgs" id="msgs" aria-live="polite"></div>
+        <div class="composer"><input id="cin" aria-label="Message"><button class="btn" id="csend" data-t="send"></button></div>
+      </div>
+    </aside>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
