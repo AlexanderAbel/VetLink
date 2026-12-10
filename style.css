@@ -604,3 +604,11 @@ button {
   background: var(--surface);
   font-size: 1.1rem;
 }
+.logo {
+  display: block;
+  height: 34px;
+  width: auto;
+  background: #E6F6F3;
+  border-radius: 8px;
+  padding: 2px 8px;
+}
